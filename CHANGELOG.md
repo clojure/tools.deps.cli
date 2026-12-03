@@ -1,6 +1,8 @@
 Changelog
 ===========
 
+* next on Dec 3, 2026
+  * Update to Clojure 1.12.8
 * 0.32.167 on Nov 18, 2026
   * Update to Clojure 1.12.7, tools.deps
 * 0.31.162 on Sep 2, 2026
