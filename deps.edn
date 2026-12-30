@@ -1,7 +1,8 @@
 {:paths ["src/main/clojure" "src/main/resources"]
  :deps {
    org.clojure/clojure {:mvn/version "1.12.8"}
-   org.clojure/tools.deps {:mvn/version "0.33.1655"}
+   org.clojure/tools.deps {:mvn/version "0.33.1674"}
+   org.slf4j/slf4j-nop {:mvn/version "2.0.20"}
  }
  :aliases {
    ;; clj -M:lint
